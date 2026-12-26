@@ -1,0 +1,90 @@
+
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+@source '../**/*.jsx';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif,
+        'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol',
+        'Noto Color Emoji';
+
+    --color-brand: #0F9D8A;
+    --color-brand-dark: #087F70;
+    --color-brand-light: #DDF5F0;
+
+    --color-app-bg: #F1F6F7;
+    --color-app-card: #FFFFFF;
+    --color-app-text: #243746;
+    --color-app-muted: #718096;
+
+    --color-income: #0F9D70;
+    --color-expense: #E15B64;
+    --color-warning: #E8A23A;
+}
+
+:root {
+    color-scheme: light;
+    --app-bg: #F1F6F7;
+    --app-card: #FFFFFF;
+    --app-text: #243746;
+    --app-muted: #718096;
+    --app-border: #E3EAED;
+    --app-primary: #0F9D8A;
+    --app-primary-hover: #087F70;
+}
+
+:root[data-theme="dark"] {
+    color-scheme: dark;
+    --app-bg: #17252D;
+    --app-card: #21343E;
+    --app-text: #EAF2F4;
+    --app-muted: #A1B2BB;
+    --app-border: #344A55;
+    --app-primary: #36B6A2;
+    --app-primary-hover: #269C8A;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--app-bg);
+    color: var(--app-text);
+    font-family: var(--font-sans);
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+::selection {
+    background: #0F9D8A;
+    color: white;
+}
+
+* {
+    scrollbar-width: thin;
+    scrollbar-color: #A7BEC0 transparent;
+}
+
+:root[data-theme="dark"] * {
+    scrollbar-color: #526A75 transparent;
+}
